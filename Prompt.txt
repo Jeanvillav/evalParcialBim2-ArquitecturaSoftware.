@@ -1,0 +1,32 @@
+Tema: Sistema de Gestión y Venta de Artesanías del Pueblo Saraguro (SGV-APS).
+
+
+Contexto del caso:
+Saraguro se caracteriza por su amplia producción de bisutería y artesanías tradicionales (collares, manillas, aretes, carteras, etc.)
+
+La asociación de artesanas de Saraguro desea un sistema web para registrar y comercializar sus productos artesanales, combinando tradición y diseño moderno. El sistema debe gestionar:
+
+Catálogo de productos: Tipo de artesanía (collares, aretes, manillas), diseño, materiales, precio, stock disponible y artesana responsable.​
+Pedidos y ventas: Registro de pedidos de clientes (locales y turistas), estado del pedido (pendiente, enviado, entregado), formas de pago y monto total.​
+Promoción y visibilidad: Registro de ferias, eventos locales y productos destacados para fortalecer la imagen cultural y las ventas.
+ 
+
+Actividades a desarrollar:
+Desarrollar una solución utilizando una arquitectura cliente/servidor de 3 capas en un solo nodo. Para ello, desarrolla los siguientes puntos:
+
+Mínimo 3 componentes bases que permitan resolver el problema.
+Aplicar la arquitectura de cliente/servidor - 3 capas en el desarrollo de la solución.
+Uso de un único node.
+Nota: Aunque las 3 capas residen en el mismo nodo físico/lógico, la separación debe ser estrictamente lógica: el cliente solo habla con la capa de presentación, la presentación con la lógica de negocio, y esta con la capa de datos.
+
+ 
+
+Entregables: A continuación se detalla el entregable de la evaluación:
+Repositorio GitHub.
+Generación de arquitectura usando DeepWiki.
+Video funcionamiento 1 min.
+ 
+
+Rúbrica evaluación:
+3 puntos: solución funcional, en el stack tecnológico que considere desarrollarlo.
+3 puntos: aplicación de arquitectura 3 capas estricta -> validación deepwiki.
